@@ -1,0 +1,114 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  line-height: 1.6;
+  scroll-behavior: smooth;
+  background: #f5f7fa;
+  padding-top: 70px; /* To avoid content hiding behind navbar */
+}
+
+/* Navbar styles */
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background: #0077ff;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: background 0.3s, box-shadow 0.3s;
+  z-index: 1000;
+}
+
+nav.scrolled {
+  background: #002147;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+nav .logo {
+  font-size: 22px;
+  font-weight: bold;
+  color: #fff;
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: white;
+  font-size: 16px;
+  padding: 6px 12px;
+  transition: 0.3s;
+  border-radius: 6px;
+}
+
+nav ul li a:hover {
+  background: white;
+  color: #0077ff;
+}
+
+/* Section as small card-like boxes */
+section {
+  max-width: 900px;
+  margin: 40px auto;
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(to right, #0077ff, #00d4ff);
+  color: white;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.15);
+}
+
+.hero h1 {
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+}
+
+.hero h1 span {
+  color: #ffdd00;
+}
+
+.hero p {
+  font-size: 1.1rem;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background: white;
+  color: #0077ff;
+  padding: 10px 20px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 6px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #ffdd00;
+  color: #002147;
+}
+
+/* Section Titles */
+h2 {
+  margin-bottom: 15px;
+  font-size: 1.8rem;
+  color: #002147;
+}
